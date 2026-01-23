@@ -47,7 +47,7 @@ The dashboard provides insights into revenue trends, customer behavior, delivery
 ---
 
 ## 🖼 Dashboard Preview
-![Sales Dashboard](images/dashboard_preview.png)
+![Sales Dashboard](dashboard_preview.png)
 
 ---
 
